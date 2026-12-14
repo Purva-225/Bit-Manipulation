@@ -45,13 +45,13 @@ My repository currently includes the following practice files:
 | 01 | Binary to Decimal Conversion | `GFG-Binary2Decimal.cpp` |
 | 02 | Decimal to Binary Conversion | `GFG-Convert Decimal to Binary.cpp` |
 | 03 | Set the K-th Bit | `Set kth Bit` |
-| 04 | 2220. Minimum Bit Flips to Convert Number | `LC- 2220 problem to return minimum flips`|
-| 05 | 2220. Minimum Bit Flips to Convert Number | `LC- Single Number - I`|
-| 06 | 2220. Minimum Bit Flips to Convert Number | `LC- Single Number - II`|
-| 07 | 2220. Minimum Bit Flips to Convert Number | `LC- Single Number - III`|
-| 08 | 2220. Minimum Bit Flips to Convert Number | `LC- Divide two numbers without multiplication and division`|
-| 09 | 2220. Minimum Bit Flips to Convert Number | `LC- Power Set Bit Manipulation`|
-| 10 | 2220. Minimum Bit Flips to Convert Number | `LC- XOR of numbers in a given range`|
+| 04 | problem to return minimum flips | `LC- 2220 problem to return minimum flips`|
+| 05 | Single Number - I | `LC- Single Number - I`|
+| 06 | Single Number - II | `LC- Single Number - II`|
+| 07 | Single Number - III | `LC- Single Number - III`|
+| 08 | Divide two numbers without multiplication and division | `LC- Divide two numbers without multiplication and division`|
+| 09 | Power Set Bit Manipulation | `LC- Power Set Bit Manipulation`|
+| 10 | XOR of numbers in a given range | `LC- XOR of numbers in a given range`|
 
 ## 🛠️ My Problem-Solving Approach
 
